@@ -1,0 +1,15 @@
+.movements_page {
+  .count_badge {
+    font-size: 0.85rem;
+    color: var(--grey--font);
+  }
+
+  .helper_notice {
+    font-size: 0.85rem;
+    color: var(--warning--color);
+    background-color: #fffbeb;
+    border: 1px solid #fde68a;
+    border-radius: 8px;
+    padding: 10px 12px;
+  }
+}
