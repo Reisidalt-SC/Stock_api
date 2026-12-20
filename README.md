@@ -1,35 +1,32 @@
-# Stock Management API
+# API de Gestão de Estoque
 
-A simple, structured Node.js REST API for managing product stock, categories, suppliers, users, and tracking inventory movements (inputs and outputs).
+API REST em Node.js estruturada para gerenciar estoque de produtos, categorias, fornecedores, usuários e o registro de movimentações de entrada e saída.
 
-## 🚀 Features
+## Funcionalidades
 
-- **User Management**: Track which user performs an inventory update.
-- **Supplier Directory**: Manage vendors and suppliers providing the goods.
-- **Category Organization**: Categorize products for clean sorting.
-- **Product Catalog**: Maintain accurate records of pricing, descriptions, and structural relations.
-- **Stock Movements Log**: Log every single inward (restock) or outward (sales/disposal) change with quantities and historical tracking.
+- **Gestão de Usuários**: identifica qual usuário realizou cada atualização de estoque.
+- **Cadastro de Fornecedores**: gerencia os fornecedores dos produtos.
+- **Organização por Categorias**: classifica produtos de forma organizada.
+- **Catálogo de Produtos**: mantém registros de preços, descrições e relacionamentos.
+- **Histórico de Movimentações**: registra entradas (reposições) e saídas (vendas/baixas) com quantidades e rastreabilidade.
 
----
-
-## 🛠️ Tech Stack
+## Tecnologias
 
 - **Runtime**: Node.js
 - **Framework**: Express.js
-- **Database Backend**: MySQL
+- **Banco de Dados**: MySQL
 - **ORM**: Sequelize
 
----
-
-## 📁 Project Structure
+## Estrutura do Projeto
 
 ```text
-Stock_api-main/
+Stock_api/
 ├── src/
-│   ├── config/       # Database connection setups
-│   ├── controllers/  # Route logic and database operations
-│   ├── models/       # Sequelize database tables and associations
-│   └── routes/       # Express HTTP endpoint definitions
-├── app.js            # Server entry point
-├── .env.example      # Template for system environment variables
-└── package.json      # Dependencies and execution scripts
+│   ├── config/       # Configuração de conexão com o banco
+│   ├── controllers/  # Lógica das rotas e operações no banco
+│   ├── models/       # Tabelas e relacionamentos no Sequelize
+│   └── routes/       # Definição dos endpoints HTTP
+├── app.js            # Ponto de entrada do servidor
+├── .env.example      # Modelo de variáveis de ambiente
+└── package.json      # Dependências e scripts de execução
+```
